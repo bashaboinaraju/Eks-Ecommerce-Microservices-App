@@ -11,7 +11,7 @@ data:
   #DB_PASSWORD: "root"
   #DB_NAME: "cloud"
 #if mysql on RDS
-  DB_HOST: "microservices-rds.c6hcg6ia80em.us-east-1.rds.amazonaws.com"
+  DB_HOST: "microservices-rds.czagwiauy8j5.ap-southeast-2.rds.amazonaws.com"
   DB_USER: "admin"
   DB_PASSWORD: "Cloud123"
   DB_NAME: "mydb"
